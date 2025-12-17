@@ -1,0 +1,13 @@
+name: workflow_dev_pr
+
+on:
+  pull_request:
+    branches:
+      - develop
+
+jobs:
+  pr_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome step
+        run: echo "Allah is the Greatest"
