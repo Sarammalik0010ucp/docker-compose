@@ -11,3 +11,4 @@ jobs:
     steps:
       - name: Welcome step
         run: echo "Allah is the Greatest"
+        
